@@ -1,0 +1,6 @@
+# Auralo-router compatibility
+/ivera-rhinestone-hoodie/images/*  /images/:splat  200
+/ivera-rhinestone-hoodie/fonts/*   /fonts/:splat   200
+/ivera-rhinestone-hoodie/          /index.html     200
+/ivera-rhinestone-hoodie           /index.html     200
+/  /index.html  200

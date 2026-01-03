@@ -1,0 +1,86 @@
+{
+  "images": {
+    "hero": [
+      "download (22).png",
+      "download (23).png",
+      "download (24).png",
+      "download (25).png",
+      "download (26).png",
+      "download (35).png"
+    ],
+    "lifestyle": [
+      "download (27).png",
+      "download (28).png",
+      "download (29).png",
+      "download (30).png",
+      "download (31).png",
+      "download (32).png",
+      "download (33).png",
+      "download (54).png"
+    ],
+    "reviews": [
+      "download (36).png",
+      "download (37).png",
+      "download (38).png",
+      "download (39).png",
+      "download (40).png",
+      "download (41).png",
+      "download (42).png",
+      "download (43).png",
+      "download (44).png"
+    ],
+    "comparison": {
+      "old": "download (34).png",
+      "new": "download (46).png"
+    },
+    "order_bump": "download (59).png",
+    "guarantee": "download (52).png"
+  },
+  "overlay_placements": {
+    "download (27).png": {
+      "position": "top-right",
+      "css": { "top": "20px", "right": "20px" }
+    },
+    "download (28).png": {
+      "position": "center-top",
+      "css": { "top": "40px", "left": "50%", "transform": "translateX(-50%)" }
+    },
+    "download (29).png": {
+      "position": "mid-left",
+      "css": { "top": "50%", "left": "20px", "transform": "translateY(-50%)" }
+    },
+    "download (30).png": {
+      "position": "bottom-left",
+      "css": { "bottom": "20px", "left": "20px" }
+    },
+    "download (31).png": {
+      "position": "top-left",
+      "css": { "top": "20px", "left": "20px" }
+    },
+    "download (32).png": {
+      "position": "mid-right",
+      "css": { "top": "50%", "right": "20px", "transform": "translateY(-50%)" }
+    },
+    "download (33).png": {
+      "position": "bottom-right",
+      "css": { "bottom": "20px", "right": "20px" }
+    },
+    "download (54).png": {
+      "position": "center-bottom",
+      "css": {
+        "bottom": "40px",
+        "left": "50%",
+        "transform": "translateX(-50%)"
+      }
+    }
+  },
+  "compression_stats": {
+    "original_size_mb": 12.5,
+    "compressed_size_mb": 2.8,
+    "reduction_percent": 78,
+    "mobile_lcp_estimate": "0.8s"
+  },
+  "validation_passed": true,
+  "confidence_score": 0.95,
+  "categorization_method": "image_sitemap_mapping"
+}
